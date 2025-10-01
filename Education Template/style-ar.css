@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: right;
+}
+
+
+header {
+    background: #6c584c;
+    color: #fff;
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+    flex-direction: row-reverse;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-direction: row-reverse;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    height: 100vh;
+    background: url("Images/hero.JPG") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-text h2 {
+    font-size: 3rem;
+    margin-bottom: -3px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    text-shadow: 3px 3px 9px rgba(0, 0, 0, 0.8);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #4f772d;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #31572c;
+}
+
+
+.container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #faf3dd;
+}
+
+p {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.about img {
+    border-radius: 15px;
+    width: 50%;
+}
+
+.about p {
+    font-size: 1.3rem;
+    line-height: 25px;
+}
+
+.teachers img {
+    border-radius: 15px;
+    width: 50%;
+}
+
+.teachers p {
+    font-size: 1.3rem;
+    line-height: 25px;
+}
+
+.certificate img {
+    border-radius: 15px;
+    width: 50%;
+}
+
+.certificate p {
+    font-size: 1.3rem;
+    line-height: 25px;
+}
+
+.course-items,
+.service-items {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.course {
+    flex: 1 1 250px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: right;
+}
+
+.meet-our-teachers {
+    margin-bottom: 3px;
+    color: black;
+}
+
+.get-certified {
+    margin-bottom: 3px;
+    color: black;
+}
+
+.about-us {
+    margin-bottom: 3px;
+    color: black;
+}
+
+.our-popular-courses {
+    color: black;
+}
+
+.contact-us {
+    text-align: center;
+    color: black;
+    margin-bottom: 5px;
+}
+
+form {
+    max-width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: right;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: right;
+}
+
+form button {
+    background: #007bff;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0056b3;
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+}
+
+@media (max-width: 992px) {
+
+    .hero-text h2 {
+        font-size: 2.5rem;
+    }
+
+    .hero-text p {
+        font-size: 1.2rem;
+    }
+
+    header nav ul {
+        gap: 15px;
+    }
+
+    header nav ul li a {
+        font-size: 0.95rem;
+    }
+
+    .course-items {
+        justify-content: center;
+    }
+
+    .about img,
+    .teachers img,
+    .certificate img {
+        width: 70%;
+        margin: 20px auto;
+        display: block;
+    }
+}
+
+@media (max-width: 600px) {
+    .course-items {
+        flex-direction: column;
+    }
+
+    .course {
+        flex-basis: auto;
+    }
+
+    .hero {
+        height: 70vh;
+    }
+
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .about img,
+    .teachers img,
+    .certificate img {
+        width: 95%;
+        margin-top: 20px;
+    }
+
+    .about p,
+    .teachers p,
+    .certificate p {
+        font-size: 1.1rem;
+        line-height: 22px;
+    }
+
+    form {
+        max-width: 90%;
+    }
+
+    header nav ul {
+        gap: 15px;
+    }
+
+    header nav ul li a {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 540px) {
+
+    header .container {
+        flex-direction: column;
+        padding: 10px 0;
+        align-items: center;
+    }
+
+    header .logo {
+        margin-bottom: 10px;
+    }
+
+    .hero-text p {
+        margin-top: 10px;
+    }
+
+    header nav {
+        width: 100%;
+        text-align: center;
+    }
+
+    header nav ul {
+        justify-content: center;
+        gap: 12px;
+        padding: 0 5px;
+    }
+
+    header nav ul li a {
+        font-size: 0.9rem;
+    }
+
+    .container {
+        margin: 20px auto;
+    }
+}
+
+@media (max-width: 372px) {
+    
+    header .container {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    
+    header nav ul {
+        flex-direction: column; 
+        gap: 0; 
+        padding: 0;
+        width: 90%; 
+        margin: auto;
+    }
+    
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+
+    header nav ul li {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+    }
+    
+    header nav ul li a {
+        display: block; 
+        padding: 5px 0;
+        font-size: 0.8rem; 
+    }
+    
+    .container {
+        width: 100%;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    .hero-text h2 {
+        font-size: 1.6rem;
+    }
+}

@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  color: #333;
+  background: #fff;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 10px 0;
+}
+
+header {
+  background: #007bff;
+  color: #fff;
+  padding: 15px 0;
+}
+
+header .logo {
+  font-size: 1.5rem;
+}
+
+header nav {
+  margin-top: 5px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  font-size: 1.1rem;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background: url("Images/hero.jpg") no-repeat center center/cover;
+  color: #fff;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-text h2 {
+  font-size: 3rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.hero-text p {
+  margin: 20px 0;
+  margin-top: -14px;
+  font-size: 1.5rem;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.6);
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+h2 {
+  text-align: center;
+}
+
+.our-services {
+  margin-bottom: 21px;
+}
+
+.our-work {
+  margin-bottom: 21px;
+}
+
+.contact-us {
+  margin-bottom: 21px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 20px auto;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.img-team {
+  height: 90vh;
+  margin-left: 60px;
+}
+
+.services .service-items {
+  display: flex;
+  gap: 20px;
+  text-align: center;
+}
+
+.services .service {
+  flex: 1;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.services .service h3 {
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+
+.portfolio .portfolio-items {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.portfolio img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+
+.testimonials .testimonial {
+  margin: 20px auto;
+  max-width: 600px;
+  text-align: center;
+  font-style: italic;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  margin: auto;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact button:hover {
+  background: #0056b3;
+}
+
+
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  header .container {
+    width: 95%;
+    padding: 10px 10px;
+  }
+
+  header nav ul {
+    gap: 12px;
+    font-size: 0.9rem;
+  }
+
+  header .logo {
+    font-size: 1.3rem;
+  }
+
+  .hero {
+    height: 60vh;
+  }
+
+  .hero-text h2 {
+    font-size: 2.2rem;
+  }
+
+  .hero-text p {
+    font-size: 1.2rem;
+  }
+
+  .img-team {
+    height: auto;
+    max-width: 90%;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .services .service-items {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .services .service {
+    flex: 0 0 calc(50% - 15px);
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  header .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-bottom: 10px;
+  }
+
+  header .logo {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  header nav {
+    width: 100%;
+  }
+
+  header nav ul {
+    justify-content: space-around;
+    font-size: 0.85rem;
+    gap: 12px;
+  }
+
+  .hero-text h2 {
+    margin-bottom: 15px;
+  }
+
+  .services .service-items {
+    flex-direction: column;
+  }
+
+  .services .service {
+    flex: 1;
+  }
+
+  .portfolio .portfolio-items {
+    grid-template-columns: 1fr;
+  }
+
+  .contact form {
+    max-width: 95%;
+  }
+}

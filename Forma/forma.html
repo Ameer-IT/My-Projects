@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Template</title>
+    <link rel="stylesheet" href="forma.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <fieldset>
+            <legend>Sign in to Continue</legend>
+            <form action="#" method="post">
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="username" placeholder="Enter Your Name" autocomplete="name"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Your Email" autocomplete="email"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter Your Password"
+                        autocomplete="current-password" required>
+                </div>
+
+                <div class="input-group checkbox-group">
+                    <div class="checkbox-wrapper">
+                        <label for="remember">Remember Me</label>
+                        <input type="checkbox" id="remember" name="remember">
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Sign in</button>
+                <div class="links">
+                    <a href="Login.html">Login</a> |
+                    <a href="create new account.html">Create New Account</a> |
+                    <a href="reset-password.html">Reset Password</a>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</body>
+
+</html>
